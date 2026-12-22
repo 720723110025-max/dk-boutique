@@ -243,6 +243,7 @@
     width: 100%;
     text-align: center;
     margin-top: 25px;
+    color:red;
 }
 .footer {
     background-color: gray;
@@ -255,12 +256,17 @@
 .footer-left {
     width: 19%;
     line-height: 30px;
+    color: black;
+}
+.footer-left p{
+    color: blue;
 }
 .footer-links {
     width: 30%;
     display: flex;
     flex-direction: column;
     gap: 10px;
+    color: black;
 }
 .footer-links a {
     color: blue;
@@ -268,9 +274,11 @@
 }
 .footer-right {
     width: 10%;
+    color: black;
 }
 .footer-right p {
     margin: 10px ;
+    color: blue;
 }
 /* Mobile Responsive */
 @media (max-width: 768px) {
