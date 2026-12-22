@@ -102,7 +102,7 @@
 }
 .card1:hover, .card2:hover, .card3:hover,
 .card4:hover, .card5:hover, .card6:hover {
-    transform: translateY(-5px);
+    transform: translatey(-5px);
 }
 .card img {
     width: 100%;
@@ -216,7 +216,7 @@
     color: lavender;
 }
 .footer {
-    background-color: gray;
+    background-color: lavender;
     color: white;
     display: flex;
     justify-content: space-around;
@@ -246,7 +246,7 @@
     color:red;
 }
 .footer {
-    background-color: gray;
+    background-color: lavender;
     color: white;
     display: flex;
     justify-content: space-around;
